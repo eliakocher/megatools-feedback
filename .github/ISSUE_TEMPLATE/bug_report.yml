@@ -1,5 +1,5 @@
 name: Bug Report
-description: Something in MegaKit doesn't work as it should.
+description: Something in MegaTools doesn't work as it should.
 labels: ["bug"]
 body:
   - type: markdown
@@ -10,10 +10,15 @@ body:
     attributes:
       label: Product
       options:
+        - MegaTools (setup, Settings, menu bar)
         - MegaClick (Finder menu, cut and paste)
         - MegaIntelligence (AI panel)
         - MegaCorners (screen corners)
-        - MegaKit (setup, Settings, menu bar)
+        - MegaSnap (window snapping)
+        - MegaDisplay (display sizes, XDR brightness)
+        - MegaMic (Mic Check, mic priority)
+        - MegaPaste (clipboard history)
+        - MegaCapture (screenshots, markup)
     validations:
       required: true
   - type: textarea
@@ -42,8 +47,8 @@ body:
   - type: input
     id: version
     attributes:
-      label: MegaKit version
-      placeholder: Menu bar → About MegaKit
+      label: MegaTools version
+      placeholder: Menu bar → About MegaTools
     validations:
       required: true
   - type: input

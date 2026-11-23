@@ -1,5 +1,5 @@
 name: Feature Request
-description: An idea that would make MegaKit better.
+description: An idea that would make MegaTools better.
 labels: ["enhancement"]
 body:
   - type: dropdown
@@ -7,10 +7,15 @@ body:
     attributes:
       label: Product
       options:
+        - MegaTools (setup, Settings, menu bar)
         - MegaClick (Finder menu, cut and paste)
         - MegaIntelligence (AI panel)
         - MegaCorners (screen corners)
-        - MegaKit (setup, Settings, menu bar)
+        - MegaSnap (window snapping)
+        - MegaDisplay (display sizes, XDR brightness)
+        - MegaMic (Mic Check, mic priority)
+        - MegaPaste (clipboard history)
+        - MegaCapture (screenshots, markup)
         - Something new
     validations:
       required: true
