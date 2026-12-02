@@ -13,6 +13,7 @@ body:
         - MegaCorners (screen corners)
         - MegaSnap (window snapping)
         - MegaDisplay (display sizes, XDR brightness)
+        - MegaStats (CPU meter, history)
         - MegaMic (Mic Check, mic priority)
         - MegaPaste (clipboard history)
         - MegaCapture (screenshots, markup)
